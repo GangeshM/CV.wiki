@@ -2,7 +2,7 @@ Myself Gangesh Mishra a **result- oriented professional** with a proven more tha
 With abilities to grasp new ideas and integrating them into the desired results, I aspire to achieve key player role in the _**## Project Control domain **_focusing on complete project execution life cycle as in planning, developing, and implementing new strategy/enhancements to existing as well as new projects. 
 
 ***
-Currently functioning as the Assistant Manager (Project Management) at M/s [Thermax Babcock & Wilcox Energy Solutions](https://www.thermaxglobal.com/) with skills related to project management, customer relationship management, application/project delivery and team management.
+Currently functioning as the Assistant Manager (Project Management) at M/s [Thermax Babcock & Wilcox Energy Solutions](https://www.thermaxglobal.com/boilers-heaters/) with skills related to project management, customer relationship management, application/project delivery and team management.
 Conversant with work in onshore & offshore both type projects. 
 
 ***

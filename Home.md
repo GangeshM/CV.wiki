@@ -1,8 +1,8 @@
-Myself Gangesh Mishra a **result- oriented professional** with expertise in Project Planning & Control capacities with a Strong interpersonal skills and positive work ethic.
+Myself Gangesh Mishra a **result- oriented professional** with a proven more than 8 years of experience in Project Planning & Control capacities with a Strong interpersonal skills and positive work ethic.
 With abilities to grasp new ideas and integrating them into the desired results, I aspire to achieve key player role in the _**## Project Control domain **_focusing on complete project execution life cycle as in planning, developing, and implementing new strategy/enhancements to existing as well as new projects. 
 
 ***
-Currently functioning as the Assistant Manager (Project Management) at M/s Thermax Babcock & Wilcox Energy Solutions Pvt Ltd with skills related to project management, customer relationship management, application/project delivery and team management.
+Currently functioning as the Assistant Manager (Project Management) at M/s [Thermax Babcock & Wilcox Energy Solutions](https://www.thermaxglobal.com/) with skills related to project management, customer relationship management, application/project delivery and team management.
 Conversant with work in onshore & offshore both type projects. 
 
 ***
@@ -15,4 +15,7 @@ Conversant with work in onshore & offshore both type projects.
 > 1. WHRS Boiler
 > 1. Analytical Skill
 > 1. MIS
+
+***
+Previously associated with M/s [thyssenkrupp Industries India Pvt Ltd](https://www.thyssenkrupp-industries-india.com/)
 

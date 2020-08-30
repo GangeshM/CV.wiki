@@ -2,7 +2,11 @@ Myself Gangesh Mishra a **result- oriented professional** with expertise in Proj
 With abilities to grasp new ideas and integrating them into the desired results, I aspire to achieve key player role in the _**## Project Control domain **_focusing on complete project execution life cycle as in planning, developing, and implementing new strategy/enhancements to existing as well as new projects. 
 
 ***
-Core Competencies
+Currently functioning as the Assistant Manager (Project Management) at M/s Thermax Babcock & Wilcox Energy Solutions Pvt Ltd with skills related to project management, customer relationship management, application/project delivery and team management.
+Conversant with work in onshore & offshore both type projects. 
+
+***
+**Core Competencies**
 > 1. Project Expediter 
 > 1. Primavera
 > 1. Microsoft Project

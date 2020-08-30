@@ -7,9 +7,9 @@ Conversant with work in onshore & offshore both type projects.
 
 ***
 **Core Competencies**
-> 1. Project Expediter 
+> 1. Project Expediter      
 > 1. Primavera
-> 1. Microsoft Project
+> 1. Microsoft Project     
 > 1. Mega EPC Projects-Power,Process Plants & Ports
 > 1. Material Handling System
 > 1. WHRS Boiler
